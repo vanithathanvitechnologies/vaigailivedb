@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "vaigaimeterauto-4f160",
+  "private_key_id": "8f6f7fac8d6dda4c76ba22e9da3f22ed9dabe802",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC7NYUPU9v1UZwI\nVmyG8WK1jwVy9MPEysqVjLcELEaghk5eEUGHatkfXZJi7QZVgMVK/XzDXtM+p7W3\nv7v/GJ8RUHEt63CnGATXtzkNPSC/1q5Wa8ZNh+hub0MRMut1TkVjHsqSojay55jO\ny+Ukq7N1JzEFyrUlUl6Tq8VBepp3tURUb+hMkvr7wnUnWfNSi1BjuyEWbR9j/7WX\nJCydVkgDThLppIZx9g62uveU+eviN4QGGC4qa5WG3b07wDXTrKqfAxC0/WEAAJEI\nrg06cpBAqAu7AHnAhsLiVorseQ9hSBli4j+A/nBlZaqROkEw3VnC09R4VEwoLv3Y\nmcKPohWvAgMBAAECggEABPTCxAgdT55MejAHiX8EdPgHVebC9AfGWzUxdyvQ5tkH\nZBgi2vnqK5lnkbTisQrKrlSNpAJzpzn7ZpTt3jABrgyqImQURGgvYKKaIQ6YOlvt\nm54Yzt6lOZ86cE8fyqg60Af1pvIibpQRCJB/TXw6MQTLmHKoXweSN2iZvUUIp9ia\nBMEFgYKpiMS61ltcxn/IHozFrkDPjxV8ix/vdkOWzBqBDFx9OkYHJWXKIskbVptJ\nzCvF2swe2CprkngZmWsGS23ASz8hsk7wHnT4YVOVS9YmzLAkGwVKJhrk6QmgbS37\n93GJDALP6GDWVfkok+dNVbiLGn3fIpudYgts9aRECQKBgQDws9FgxWRkU4WE/FH4\n5sje04I4/e/13ZgDTCXQ33Ytnnr+ThPJiksfPnfgsSsjZiQ5dP158PaIs9kc8GMA\nkqHMYi2RMvEHX3TGlY1jZkFHkHFb7cxmJJBTaHfFPADslqkwTcc1eG66vREyJxIO\nyvkllGD/QZmeDfy7MHVZ/e0cSwKBgQDHG2ATxSDcFwJrNlzynwZfg2bCwvwVU35T\nn3gmAQDZqiD2+EuY8ApWsTnc0VQAvmFu8apqEerZI7Bp3VcANP+yWSgq0Ht2xvaN\n5VGG0M3j/zwNX0mAekNIwnVrQEBw386x+6cjxi85PpLtJ6+2459DOmsJ4lWD+s4T\nMiFPLjmFrQKBgECaotnsYROkbzPQXVgG6WcVMeCGF7/P6BsKdyPmtltsK+rRnfH8\nEkmihJ5kLwXjRlm9ksMF78WlL+Lailf/AzpOJ5jPKW4nKrqaLUa+jUrd8+8Olkvc\nCHi6k1r2zfCyR1rVpWAuoNmyIUlqvygFRnXVq2sXelm3u1uql/S9eMSdAoGAN4Vf\ntkObFSRpbUIcix9jJJE8v4SlzMCaknD+jQJsnUW+qX+1fPE6wM/sxbGtjgOIoepL\nzgYvCdvU3sB0+T7OKoqIE+BM/WMf75OJt2FUeIZ81XHDykrNpmVrXrvs/Ey8k48M\nHYKvOnRDflQ5wHMavyF0Ja5ykDoI6vtopG7MZYUCgYEA4qf3hdmiC6nn6duJBcDj\ncnO+pcdVX0tsVnw309oUjanXLnNN+W/WsqeNJHngtirc+HCuYb8Mp67c6wesOaW6\nHdyFzO0Pqgwkki6Gy0Ga0jopYlXr5Kau4hFFzkQJb5zSZiFE6aMM+bCCliyiBczM\niaLEUeBulJEYAI34lIxtUtI=\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-agxrg@vaigaimeterauto-4f160.iam.gserviceaccount.com",
+  "client_id": "111714208043232700193",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-agxrg%40vaigaimeterauto-4f160.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
